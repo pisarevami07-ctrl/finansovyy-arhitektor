@@ -229,23 +229,52 @@
         </div>
     </section>
 
-    <!-- Экран 2: Интерактивная карусель Кейсов -->
+    <!-- Экран 2: Кейсы -->
     <section id="cases" class="py-20 md:py-28 bg-graphite-900 hairline-top hairline-bottom relative overflow-hidden">
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
-            
-            <!-- Шапка секции и управление каруселью -->
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 fade-in">
-                <div>
-                    <span class="text-[10px] md:text-xs text-gold uppercase tracking-[0.2em]">Твердые результаты</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-white mt-3">Результаты моей работы в цифрах</h2>
-                    <p class="text-sm sm:text-base text-muted font-light mt-3 max-w-2xl">
-                        Я не просто выстраиваю финансовый учёт. Я помогаю бизнесу зарабатывать больше, сохранять деньги и уверенно развиваться.
-                    </p>
-                </div>
+            <div class="mb-8 md:mb-12 fade-in">
+                <span class="text-[10px] md:text-xs text-gold uppercase tracking-[0.2em]">Твердые результаты</span>
+                <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl text-white mt-3">Результаты моей работы в цифрах</h2>
+                <p class="text-sm sm:text-base text-muted font-light mt-3 max-w-2xl">
+                    Я не просто выстраиваю финансовый учёт. Я помогаю бизнесу зарабатывать больше, сохранять деньги и уверенно развиваться.
+                </p>
+            </div>
 
-                <!-- Кнопки переключения и счетчик -->
-                <div class="flex items-center gap-6 self-start md:self-end shrink-0">
-                    <span id="caseCounter" class="font-serif text-xl md:text-2xl text-gold tracking-widest">01 / 05</span>
+            <article id="featured-case" aria-labelledby="featuredCaseTitle" class="grid grid-cols-1 lg:grid-cols-12 overflow-hidden border border-gold/50 bg-graphite-800 mb-10 md:mb-12 fade-in">
+                <div class="lg:col-span-5 bg-graphite-900/90 p-6 sm:p-12 border-b lg:border-b-0 lg:border-r border-gold/25 flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase tracking-[0.2em] text-gold border border-gold/40 px-3 py-1 inline-block mb-6">Кейс I • Гипермаркет стройматериалов</span>
+                        <h3 id="featuredCaseTitle" class="font-serif text-2xl sm:text-3xl lg:text-4xl text-white leading-snug mb-8">+40% к прибыли и 100 млн ₽ свободных денег</h3>
+                    </div>
+                    <div class="space-y-4 pt-6 hairline-top">
+                        <div class="text-xs uppercase tracking-widest text-gold mb-2">Результаты за 1 год:</div>
+                        <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">+40%</span><span class="text-xs text-light uppercase tracking-wider">— рост чистой прибыли</span></div>
+                        <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">100+ млн ₽</span><span class="text-xs text-light uppercase tracking-wider">— высвобождено из запасов</span></div>
+                        <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">−20%</span><span class="text-xs text-light uppercase tracking-wider">— сокращение товарных остатков</span></div>
+                        <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">+20%</span><span class="text-xs text-light uppercase tracking-wider">— рост оборачиваемости</span></div>
+                        <div class="text-xs text-muted pt-2">✦ Полный отказ от кредитов на пополнение оборотных средств.</div>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 p-6 sm:p-12 flex flex-col justify-center space-y-8">
+                    <div>
+                        <div class="text-xs uppercase tracking-[0.2em] text-gold mb-3">Что сделала</div>
+                        <p class="text-sm sm:text-base text-muted font-light leading-relaxed">
+                            Внедрила систему управления запасами и закупками, провела глубокий ABC/XYZ-анализ, выявила товары-локомотивы и неликвидные остатки. Настроила регулярное планирование закупок и контроль эффективности ассортимента.
+                        </p>
+                    </div>
+                    <div class="p-6 bg-graphite-900/60 border-l-2 border-gold">
+                        <div class="text-xs uppercase tracking-[0.2em] text-white mb-2">Результат для собственника</div>
+                        <p class="text-sm sm:text-base text-light font-light leading-relaxed">
+                            Более 100 млн ₽ перестали лежать мертвым грузом на складе, компания увеличила чистую прибыль на 40% и полностью избавилась от потребности в оборотных кредитах.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <div class="flex flex-wrap items-center justify-between mb-5 gap-4 fade-in">
+                <h3 class="font-serif text-2xl sm:text-3xl text-white">Другие кейсы</h3>
+                <div class="flex items-center gap-4 sm:gap-6 shrink-0">
+                    <span id="caseCounter" aria-live="polite" class="font-serif text-xl md:text-2xl text-gold tracking-widest">01 / 04</span>
                     <div class="flex items-center gap-2">
                         <button onclick="moveCarousel(-1)" aria-label="Предыдущий кейс" class="w-12 h-12 border border-gold/40 hover:border-gold hover:bg-gold text-gold hover:text-graphite-900 flex items-center justify-center transition-all cursor-pointer">
                             ←
@@ -260,39 +289,6 @@
             <!-- Окно карусели -->
             <div class="overflow-hidden border border-gold/30 bg-graphite-800 fade-in">
                 <div id="casesTrack" class="flex transition-transform duration-700 ease-in-out">
-                    
-                    <!-- Кейс 1 -->
-                    <div class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12">
-                        <div class="lg:col-span-5 bg-graphite-900/90 p-8 sm:p-12 border-b lg:border-b-0 lg:border-r border-gold/25 flex flex-col justify-between">
-                            <div>
-                                <span class="text-[10px] uppercase tracking-[0.2em] text-gold border border-gold/40 px-3 py-1 inline-block mb-6">Кейс I • Гипермаркет стройматериалов</span>
-                                <h3 class="font-serif text-2xl sm:text-3xl text-white leading-snug mb-8">+40% к прибыли и 100 млн ₽ свободных денег</h3>
-                            </div>
-                            <div class="space-y-4 pt-6 hairline-top">
-                                <div class="text-xs uppercase tracking-widest text-gold mb-2">Результаты за 1 год:</div>
-                                <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">+40%</span><span class="text-xs text-light uppercase tracking-wider">— рост чистой прибыли</span></div>
-                                <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">100+ млн ₽</span><span class="text-xs text-light uppercase tracking-wider">— высвобождено из запасов</span></div>
-                                <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">−20%</span><span class="text-xs text-light uppercase tracking-wider">— сокращение товарных остатков</span></div>
-                                <div class="flex items-baseline gap-3"><span class="font-serif text-2xl text-gold">+20%</span><span class="text-xs text-light uppercase tracking-wider">— рост оборачиваемости</span></div>
-                                <div class="text-xs text-muted pt-2">✦ Полный отказ от кредитов на пополнение оборотных средств.</div>
-                            </div>
-                        </div>
-                        <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center space-y-8">
-                            <div>
-                                <div class="text-xs uppercase tracking-[0.2em] text-gold mb-3">Что сделала</div>
-                                <p class="text-sm sm:text-base text-muted font-light leading-relaxed">
-                                    Внедрила систему управления запасами и закупками, провела глубокий ABC/XYZ-анализ, выявила товары-локомотивы и неликвидные остатки. Настроила регулярное планирование закупок и контроль эффективности ассортимента.
-                                </p>
-                            </div>
-                            <div class="p-6 bg-graphite-900/60 border-l-2 border-gold">
-                                <div class="text-xs uppercase tracking-[0.2em] text-white mb-2">Результат для собственника</div>
-                                <p class="text-sm sm:text-base text-light font-light leading-relaxed">
-                                    Более 100 млн ₽ перестали лежать мертвым грузом на складе, компания увеличила чистую прибыль на 40% и полностью избавилась от потребности в оборотных кредитах.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
                     <!-- Кейс 2 -->
                     <div class="w-full shrink-0 grid grid-cols-1 lg:grid-cols-12">
                         <div class="lg:col-span-5 bg-graphite-900/90 p-8 sm:p-12 border-b lg:border-b-0 lg:border-r border-gold/25 flex flex-col justify-between">
@@ -419,11 +415,10 @@
             <!-- Точки пагинации и сноска -->
             <div class="flex flex-col sm:flex-row items-center justify-between mt-8 gap-4">
                 <div class="flex items-center gap-3">
-                    <button onclick="goToCase(0)" aria-label="Кейс 1" class="case-dot h-1.5 w-10 bg-gold transition-all duration-300 cursor-pointer"></button>
-                    <button onclick="goToCase(1)" aria-label="Кейс 2" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
-                    <button onclick="goToCase(2)" aria-label="Кейс 3" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
-                    <button onclick="goToCase(3)" aria-label="Кейс 4" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
-                    <button onclick="goToCase(4)" aria-label="Кейс 5" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
+                    <button onclick="goToCase(0)" aria-label="Кейс 2" aria-current="true" class="case-dot h-1.5 w-10 bg-gold transition-all duration-300 cursor-pointer"></button>
+                    <button onclick="goToCase(1)" aria-label="Кейс 3" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
+                    <button onclick="goToCase(2)" aria-label="Кейс 4" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
+                    <button onclick="goToCase(3)" aria-label="Кейс 5" class="case-dot h-1.5 w-3 bg-gold/30 transition-all duration-300 cursor-pointer"></button>
                 </div>
                 <span class="text-xs text-muted font-light">Все кейсы реализованы под строгим соглашением о неразглашении (NDA).</span>
             </div>
@@ -933,22 +928,24 @@
         }
 
         // Логика интерактивной карусели Кейсов
+        const casesTrack = document.getElementById('casesTrack');
+        const totalCases = casesTrack?.childElementCount ?? 0;
         let currentCaseIndex = 0;
-        const totalCases = 5;
 
         function updateCarouselUI() {
-            const track = document.getElementById('casesTrack');
             const counter = document.getElementById('caseCounter');
             const dots = document.querySelectorAll('.case-dot');
 
-            if (track) {
-                track.style.transform = `translateX(-${currentCaseIndex * 100}%)`;
+            if (casesTrack) {
+                casesTrack.style.transform = `translateX(-${currentCaseIndex * 100}%)`;
             }
             if (counter) {
-                counter.textContent = `0${currentCaseIndex + 1} / 0${totalCases}`;
+                const position = String(currentCaseIndex + 1).padStart(2, '0');
+                counter.textContent = `${position} / ${String(totalCases).padStart(2, '0')}`;
             }
 
             dots.forEach((dot, idx) => {
+                dot.setAttribute('aria-current', String(idx === currentCaseIndex));
                 if (idx === currentCaseIndex) {
                     dot.classList.remove('bg-gold/30', 'w-3');
                     dot.classList.add('bg-gold', 'w-10');
@@ -970,7 +967,6 @@
         }
 
         // Поддержка свайпов пальцем на мобильных устройствах для карусели
-        const casesTrack = document.getElementById('casesTrack');
         let touchStartX = 0;
         let touchEndX = 0;
 
