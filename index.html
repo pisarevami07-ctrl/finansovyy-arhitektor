@@ -162,8 +162,8 @@
             </nav>
 
             <!-- Кнопка связи -->
-            <a href="#contact" class="text-[10px] sm:text-xs uppercase tracking-[0.15em] font-medium text-gold border border-gold/50 hover:border-gold hover:bg-gold hover:text-graphite-900 transition-all px-4 sm:px-6 py-2 sm:py-3">
-                Связаться
+            <a href="https://t.me/MarinaPisarevaFindir" target="_blank" rel="noopener noreferrer" class="text-[10px] sm:text-xs uppercase tracking-[0.15em] font-medium text-gold border border-gold/50 hover:border-gold hover:bg-gold hover:text-graphite-900 transition-all px-4 sm:px-6 py-2 sm:py-3">
+                Написать в Telegram
             </a>
         </div>
     </header>
@@ -193,12 +193,12 @@
                     </h1>
                     
                     <p class="text-sm md:text-base text-muted font-light leading-relaxed max-w-xl mb-8">
-                        Оцифровываю бизнес крупного масштаба: от финансовых слепых зон и замороженных запасов до прогнозируемого и управляемого роста чистой прибыли. Строго. Конфиденциально. На основе твердых цифр.
+                        Помогаю собственникам понять, где бизнес теряет прибыль, и выстроить управленческий учёт, на который можно опереться в решениях.
                     </p>
 
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="https://t.me/MarinaPisarevaFindir" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-graphite-900 font-serif text-base px-8 py-4 transition-colors text-center">
-                            Обсудить задачи бизнеса →
+                            Обсудить задачу в Telegram
                         </a>
                         <a href="#cases" class="inline-flex items-center justify-center border border-gold/50 hover:border-gold text-light hover:text-gold text-xs uppercase tracking-[0.15em] px-8 py-4 transition-colors text-center">
                             Смотреть кейсы
@@ -640,11 +640,11 @@
                 </div>
                 <h3 class="font-serif text-xl sm:text-2xl md:text-3xl text-white mb-4">Ваш бизнес теряет деньги</h3>
                 <p class="text-sm md:text-base text-muted font-light mb-6 md:mb-8 max-w-2xl mx-auto">
-                    Каждый отмеченный пункт — это скрытая утечка капитала. Оставьте заявку на стратегический аудит, чтобы оцифровать бизнес и вернуть полный контроль над цифрами.
+                    Если отметили знакомые симптомы, напишите мне в Telegram. Обсудим, с чего начать проверку.
                 </p>
-                <button onclick="document.getElementById('clientName').focus(); window.location.href='#contact';" class="inline-block w-full sm:w-auto bg-gold hover:bg-gold-hover text-graphite-900 font-serif text-base md:text-lg px-6 md:px-10 py-3 md:py-4 transition-colors">
-                    Решить проблему на аудите
-                </button>
+                <a href="https://t.me/MarinaPisarevaFindir" target="_blank" rel="noopener noreferrer" class="inline-block w-full sm:w-auto bg-gold hover:bg-gold-hover text-graphite-900 font-serif text-base md:text-lg px-6 md:px-10 py-3 md:py-4 transition-colors">
+                    Обсудить результат в Telegram
+                </a>
             </div>
         </div>
     </section>
@@ -661,7 +661,7 @@
                             <span class="font-serif text-xl md:text-2xl text-gold">M</span>
                         </div>
                         <h2 class="font-serif text-2xl sm:text-3xl md:text-4xl text-white mb-3 md:mb-4">Назначить аудит</h2>
-                        <p class="text-sm text-muted font-light">Оставьте заявку для предварительного обсуждения задач вашего бизнеса. Абсолютная конфиденциальность гарантирована.</p>
+                        <p class="text-sm text-muted font-light">Напишите мне в Telegram, чтобы обсудить задачу и выбрать время для первого разговора.</p>
                     </div>
 
                     <div class="space-y-6">
@@ -680,37 +680,26 @@
                     </div>
                 </div>
 
-                <!-- Правая часть: Форма -->
+                <!-- Правая часть: Первый разговор и сообщение в Telegram -->
                 <div class="p-8 lg:p-20 flex flex-col justify-center bg-graphite-900/50">
-                    <form id="auditForm" class="w-full max-w-md mx-auto" onsubmit="handleFormSubmit(event)">
-                        <div id="formFields">
-                            <div class="mb-8 md:mb-10">
+                    <div class="w-full max-w-md mx-auto">
+                        <h3 class="font-serif text-2xl md:text-3xl text-white mb-3">Как проходит первый разговор</h3>
+                        <p class="text-sm md:text-base text-muted font-light leading-relaxed mb-8">Спрошу, чем занимается ваш бизнес, как сейчас устроен учёт и какое решение вам нужно принять. Вместе определим, с чего начать и какой формат работы подойдёт.</p>
+                        <form id="auditForm" action="https://t.me/MarinaPisarevaFindir" onsubmit="openTelegramDraft(event)">
+                            <div class="mb-6">
                                 <label for="clientName" class="block text-[10px] text-gold uppercase tracking-widest mb-3">Ваше имя и компания</label>
-                                <input type="text" id="clientName" required="" class="w-full bg-transparent border-b border-graphite-700 text-white pb-3 text-sm focus:border-gold transition-colors font-light placeholder:text-graphite-700" placeholder="Например: Иван, ООО Вектор">
+                                <input type="text" id="clientName" required pattern=".*\S.*" maxlength="120" class="w-full bg-transparent border-b border-graphite-700 text-white pb-3 text-sm focus:border-gold transition-colors font-light placeholder:text-graphite-700" placeholder="Например: Иван, ООО Вектор">
                             </div>
-                            <div class="mb-8 md:mb-10">
+                            <div class="mb-6">
                                 <label for="clientContact" class="block text-[10px] text-gold uppercase tracking-widest mb-3">Телефон или Telegram</label>
-                                <input type="text" id="clientContact" required="" class="w-full bg-transparent border-b border-graphite-700 text-white pb-3 text-sm focus:border-gold transition-colors font-light placeholder:text-graphite-700" placeholder="+7 (___) ___-__-__ или @username">
+                                <input type="text" id="clientContact" required pattern=".*\S.*" maxlength="120" class="w-full bg-transparent border-b border-graphite-700 text-white pb-3 text-sm focus:border-gold transition-colors font-light placeholder:text-graphite-700" placeholder="+7 (___) ___-__-__ или @username">
                             </div>
-                            
-                            <button type="submit" id="submitBtn" class="w-full bg-gold hover:bg-gold-hover text-graphite-900 font-serif text-base md:text-lg py-4 transition-colors mb-4">
-                                Отправить запрос
+                            <button type="submit" class="w-full bg-gold hover:bg-gold-hover text-graphite-900 font-serif text-base md:text-lg py-4 transition-colors mb-3">
+                                Открыть черновик в Telegram
                             </button>
-                            <p class="text-[10px] text-muted font-light text-center">
-                                Нажимая кнопку, вы соглашаетесь с политикой строгой конфиденциальности (NDA).
-                            </p>
-                        </div>
-
-                        <!-- Сообщение об успехе -->
-                        <div id="successMsg" class="hidden text-center py-6 md:py-8">
-                            <div class="text-gold text-4xl mb-4">✓</div>
-                            <h3 class="font-serif text-xl md:text-2xl text-white mb-2">Запрос принят</h3>
-                            <p class="text-sm text-muted font-light mb-6">Я свяжусь с вами в ближайшее время для согласования времени аудита.</p>
-                            <a href="https://t.me/MarinaPisarevaFindir" target="_blank" rel="noopener noreferrer" class="inline-block border border-gold text-gold hover:bg-gold hover:text-graphite-900 transition-colors px-6 py-3 text-[10px] md:text-xs uppercase tracking-widest">
-                                Написать в Telegram
-                            </a>
-                        </div>
-                    </form>
+                            <p class="text-xs text-muted font-light text-center">В Telegram можно проверить и отправить сообщение.</p>
+                        </form>
+                    </div>
                 </div>
 
             </div>
@@ -1000,30 +989,15 @@
             }, { passive: true });
         }
 
-        // Обработка формы
-        function handleFormSubmit(e) {
-            e.preventDefault();
-            const btn = document.getElementById('submitBtn');
-            const name = document.getElementById('clientName').value.trim();
-            const contact = document.getElementById('clientContact').value.trim();
+        function openTelegramDraft(event) {
+            event.preventDefault();
+            const form = event.currentTarget;
+            const name = form.elements.clientName.value.trim();
+            const contact = form.elements.clientContact.value.trim();
+            const telegram = new URL(form.action);
 
-            if(!name || !contact) return;
-
-            btn.textContent = 'Обработка...';
-            btn.style.opacity = '0.7';
-
-            setTimeout(() => {
-                try {
-                    localStorage.setItem('lead_name', name);
-                    localStorage.setItem('lead_contact', contact);
-                    localStorage.setItem('lead_date', new Date().toISOString());
-                } catch (err) {
-                    // Fallback if localStorage is restricted in iframe
-                }
-
-                document.getElementById('formFields').classList.add('hidden');
-                document.getElementById('successMsg').classList.remove('hidden');
-            }, 800);
+            telegram.searchParams.set('text', `Здравствуйте, Марина! Хочу обсудить финансовый аудит.\n\nИмя и компания: ${name}\nКонтакт: ${contact}`);
+            window.location.assign(telegram.href);
         }
 
         // Логика модального окна «Подробнее обо мне» с автозапуском видео
